@@ -1,0 +1,17 @@
+
+
+<div>
+  <label for="name">Hotel Name:</label><br/>
+  <input id="name" type="text" [(ngModel)]="hotel.name" placeholder="Enter Hotel Name" /><br/><br/>
+
+  <label for="location">Location:</label><br/>
+  <input id="location" type="text" [(ngModel)]="hotel.location" placeholder="Enter Location" /><br/><br/>
+
+  <label for="rating">Rating:</label><br/>
+  <input id="rating" type="number" [(ngModel)]="hotel.rating" placeholder="Enter Rating" /><br/><br/>
+
+  <label for="establishedDate">Established Date:</label><br/>
+  <input id="establishedDate" type="date" [(ngModel)]="hotel.establishedDate" placeholder="Select Date" /><br/><br/>
+
+  <button (click)="addHotel()">Add Hotel</button>
+</div>

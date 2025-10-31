@@ -1,0 +1,74 @@
+
+body {
+  background-color: #fff4f8; /* Soft pink background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  background: #ffffff;
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(232, 62, 140, 0.15);
+  border-top: 4px solid #e83e8c;
+}
+
+h2 {
+  text-align: center;
+  color: #e83e8c; /* Rose Pink */
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #4a4a4a;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+input:focus {
+  border-color: #e83e8c;
+  box-shadow: 0 0 6px rgba(232, 62, 140, 0.3);
+  outline: none;
+}
+
+
+button {
+  width: 100%;
+  background-color: #e83e8c;
+  color: #fff;
+  border: none;
+  padding: 10px 0;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #d63384;
+  transform: scale(1.02);
+}
+
+
+@media (max-width: 480px) {
+  form {
+    padding: 25px 20px;
+    margin: 60px 10px;
+  }
+}
